@@ -4,7 +4,7 @@ M.S. student in Communications Engineering at National Tsing Hua University (Net
 
 **Languages:** Python, C/C++, MATLAB, Verilog  ·  **Tools:** PyTorch, OpenCV, Docker, Linux, Git
 
-## Selected projects
+## Projects
 
 | Project | What it is | Stack |
 |---|---|---|
