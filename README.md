@@ -6,7 +6,7 @@ M.S. student in Communications Engineering at National Tsing Hua University (Net
 
 ## Projects
 
-| Project | What it is | Stack |
+| Project | What it is | Language |
 |---|---|---|
 | [meme200-jpeg-artifact-removal](https://github.com/pliaoang/meme200-jpeg-artifact-removal) | Dataset and NAFNet baseline for repeated JPEG / resize / crop degradation | PyTorch |
 | [jpeg-codec-c](https://github.com/pliaoang/jpeg-codec-c) | JPEG-style codec from scratch: DCT, quantization, RLE, Huffman | C |
