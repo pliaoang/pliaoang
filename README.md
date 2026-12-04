@@ -8,7 +8,7 @@ M.S. student in Communications Engineering at National Tsing Hua University (Net
 
 | Project | What it is | Language/Framework |
 |---|---|---|
-| [meme200-jpeg-artifact-removal](https://github.com/pliaoang/meme200-jpeg-artifact-removal) | Dataset and NAFNet baseline for repeated JPEG / resize / crop degradation | PyTorch |
+| [meme200-jpeg-artifact-removal](https://github.com/pliaoang/meme200-jpeg-artifact-removal) | Dataset and NAFNet baseline for repeated JPEG / resize / crop degradation | Python/PyTorch |
 | [jpeg-codec-c](https://github.com/pliaoang/jpeg-codec-c) | JPEG-style codec from scratch: DCT, quantization, RLE, Huffman | C |
 | [ofdm-receiver-verilog](https://github.com/pliaoang/ofdm-receiver-verilog) | OFDM receiver from floating-point model to fixed-point RTL | MATLAB, Verilog |
 | [adaptive-channel-equalization](https://github.com/pliaoang/adaptive-channel-equalization) | NLMS / RLS / DFE / data-reuse equalizers for QPSK | MATLAB |
