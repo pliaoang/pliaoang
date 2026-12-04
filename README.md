@@ -12,6 +12,6 @@ M.S. student in Communications Engineering at National Tsing Hua University (Net
 | [jpeg-codec-c](https://github.com/pliaoang/jpeg-codec-c) | JPEG-style codec from scratch: DCT, quantization, RLE, Huffman | C |
 | [ofdm-receiver-verilog](https://github.com/pliaoang/ofdm-receiver-verilog) | OFDM receiver from floating-point model to fixed-point RTL | MATLAB, Verilog |
 | [adaptive-channel-equalization](https://github.com/pliaoang/adaptive-channel-equalization) | NLMS / RLS / DFE / data-reuse equalizers for QPSK | MATLAB |
-| [Speech2Landmark](https://github.com/pliaoang/Speech2Landmark) | Speech-driven lip landmark animation (undergraduate project) | PyTorch, MediaPipe |
+| [Speech2Landmark](https://github.com/pliaoang/Speech2Landmark) | Speech-driven lip landmark animation (undergraduate project) | Python, PyTorch, MediaPipe |
 | [fpga-memory-card-game](https://github.com/pliaoang/fpga-memory-card-game) | Card-flipping memory game on a Spartan-3E with an LCD | Verilog |
 | [license-plate-localization](https://github.com/pliaoang/license-plate-localization) | Plate character localization with classical image processing | MATLAB |
