@@ -1,6 +1,6 @@
 # Hi, I'm Pang-Chen Liao 👋
 
-M.S. student in Communications Engineering at National Tsing Hua University (Networked Video Lab). I work on **computer vision and deep learning for imaging** — image restoration, generative models, RAW/Bayer image processing and camera ISP — with a background in signal processing and communications from National Taipei University.
+M.S. student in Communications Engineering at National Tsing Hua University, where I conduct research in the Networked Video Lab. My work focuses on computer vision and deep learning for imaging, including image restoration, generative models, RAW/Bayer image processing, and camera ISP. I received my B.S. in Communication Engineering from National Taipei University.
 
 **Languages:** Python, C/C++, MATLAB, Verilog  ·  **Tools:** PyTorch, OpenCV, Docker, Linux, Git
 
